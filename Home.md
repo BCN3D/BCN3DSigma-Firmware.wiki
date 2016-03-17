@@ -18,4 +18,12 @@ So for example, the development branches `1.1.4_a` and `1.1.4_b` include a serie
 This is a classic code development process and we want more, so we really want you to participate from the very beginning :+1: .
 
 Now every development branch will be properly labeled and documented with a list of changes and priorities. This way users can test the fixes right away or solve them and [pull-requesting](https://help.github.com/articles/using-pull-requests/) on the fly. 
+
+##Branches
+Each development branch will have a dedicated page where all the bugs will be listed and documented. 
+
+The actual development branches are: 
+
+* `1.1.4_a`
+* `1.1.4_b`
  
