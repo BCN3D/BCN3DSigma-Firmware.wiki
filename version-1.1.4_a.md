@@ -24,7 +24,7 @@ Changes of the version `1.1.4_a`
 
 • Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker those movements.
 
-• Some movements have been deleted or changed: Innecessay or incoherent movements have been fixed. In upcomimg updates, more will be fixed.
+• Some movements have been deleted or changed: Unnecessay or incoherent movements have been fixed. In upcomimg updates, more will be fixed.
 
 • EEPROM version updated: Now V13 and before V12. This update means that we EEPROM values will be reset once after first start.
 
