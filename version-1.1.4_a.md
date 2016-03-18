@@ -20,7 +20,7 @@ Changes of the version `1.1.4_a`
 
 • Some problems on Pause/Resume Print: Added a new progress window during the pause extruders movements to make sure that we do not execute another Gcode Command. After Resume, it is not necessary.
 
-• Bug Adjust filament purge and accept: When we pressed at the same time purge and accept,  the machine crashed because we execute 2 Gcodes at the same time. Now, when we press purge we can not do accept during this process and when we press accept show us a progress window.
+• Bug Adjust filament purge and accept: When we pressed at the same time purge and accept,  the machine crashed because we execute 2 Gcodes at the same time. Now, when we press purge we can not do accept while extruder is purging and when we press accept show us a progress window.
 
 • Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker those movements.
 
