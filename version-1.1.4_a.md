@@ -28,11 +28,17 @@ Changes of the version `1.1.4_a`:
 
 **#14** [Info] EEPROM version updated: Now V13 and before V12. This update means that we EEPROM values will be reset once after first start.
 
-**#15** [Enhancement] New G-Codes: M510 and M520. Command is case sensitive.
-* M510-Change temps left hotend config and 
-* M520-Change temps right hotend config. 
+**#15** [Enhancement] New G-Codes: M510 and M520. Command is case sensitive!
+
+**i**: insert filament temperature
+**r**: remove filament temperature
+**b**: bed temperature
+**p**: printing temperature
+
+* M510: Change temperatures of the left hotend 
+* M520: Change temperatures of the right hotend 
 
 Format example: _**M510 i210 r170 b70 p210.**_
 
-**#16** M505 command changes: Now it's mandatory to save the current date to properly reset the statistics.
+**#16** [Bug] M505 command changes: Now it's mandatory to save the current date to properly reset the statistics.
 
