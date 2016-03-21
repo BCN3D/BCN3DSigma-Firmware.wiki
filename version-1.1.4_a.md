@@ -22,13 +22,17 @@ Changes of the version `1.1.4_a`:
 
 **#11** [Bug] Adjust filament purge and accept: When we pressed at the same time purge and accept,  the machine crashed because we execute 2 Gcodes at the same time. Now, when we press purge we can not do accept while extruder is purging and when we press accept show us a progress window.
 
-**#12** Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker XYZ movements.
+**#12** [Enhancement] Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker XYZ movements.
 
-**#13** Some movements have been deleted or changed: Unnecessay or incoherent movements have been fixed. In upcomimg updates, more will be fixed.
+**#13** [Enhancement] Some movements have been deleted or changed: Unnecessay or incoherent movements have been fixed. In upcomimg updates, more will be improved.
 
-**#14** EEPROM version updated: Now V13 and before V12. This update means that we EEPROM values will be reset once after first start.
+**#14** [Info] EEPROM version updated: Now V13 and before V12. This update means that we EEPROM values will be reset once after first start.
 
-**#15** New Mcodes: M510 and M520: M510-Change temps left hotend config and M520-Change temps right hotend config. Format: e.g. M510 i210 r170 b70 p210.
+**#15** [Enhancement] New G-Codes: M510 and M520. Command is case sensitive.
+* M510-Change temps left hotend config and 
+* M520-Change temps right hotend config. 
 
-**#16** M505 command changes: Now when we reset the statistics, we save the date.
+Format example: _**M510 i210 r170 b70 p210.**_
+
+**#16** M505 command changes: Now it's mandatory to save the current date to properly reset the statistics.
 
