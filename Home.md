@@ -19,6 +19,26 @@ This is a classic code development process and we want more, so we really want y
 
 Now every development branch will be properly labeled and documented with a list of changes and priorities. This way users can test the fixes right away or solve them and [pull-requesting](https://help.github.com/articles/using-pull-requests/) on the fly. 
 
+##Testing
+If you want to be the first to test the new firmware features, please follow the next guidelines. 
+
+####Old way - Repository not cloned
+1. Go to the main repository page and select the branch tagged as RC (Release Candidate).
+2. Download the `.zip`. Unzip it and fire up Cura-BCN3D. 
+3. Select the option in the menu: `Machine > Install Custom Firmware`
+4. Go to the repository folder you've just downloaded and select the `.hex` file under the `Compiled Firmware` folder. 
+5. The firmware will be uploaded. You can find more detailed info in this [wiki page](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Manually-changing-the-firmware-in-Cura).
+
+####Cool way - Repository cloned
+
+```git
+git clone https://github.com/BCN3D/BCN3DSigma-Firmware
+cd ./BCN3DSigma-Firmware
+git checkout v01-X.X.X_RC
+git pull 
+``` 
+You have the repository cloned and updated. Take notice of the branch name. You can find the version name under the section **branches**. Find the `.hex` file under the `Compiled Firmware` folder and upload it via Cura-BCN3D.
+
 ##Branches
 Each development branch will have a dedicated page where all the bugs will be listed and documented. 
 
