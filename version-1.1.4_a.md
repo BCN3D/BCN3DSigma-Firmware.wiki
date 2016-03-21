@@ -22,7 +22,7 @@ Changes of the version `1.1.4_a`
 
 • #11 Bug Adjust filament purge and accept: When we pressed at the same time purge and accept,  the machine crashed because we execute 2 Gcodes at the same time. Now, when we press purge we can not do accept while extruder is purging and when we press accept show us a progress window.
 
-• #12 Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker those movements.
+• #12 Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker XYZ movements.
 
 • #13 Some movements have been deleted or changed: Unnecessay or incoherent movements have been fixed. In upcomimg updates, more will be fixed.
 
