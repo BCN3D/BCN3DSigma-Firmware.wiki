@@ -1,6 +1,6 @@
 Changes of the version `1.1.4_a`
 
-• #1 BUG during purge : Issue when we did spam on purge button.
+• #1 BUG during purge : Crash when we did spam on purge button.
 
 • #2 Thermal runaway protection: Activated the machine protect system in case of termistor failure, printer do not burn itself.
 
