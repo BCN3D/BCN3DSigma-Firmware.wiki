@@ -1,34 +1,34 @@
-Changes of the version `1.1.4_a`
+Changes of the version `1.1.4_a`:
 
-• #1 BUG during purge : Crash when we did spam on purge button.
+**#1** [Bug] during purge : users were able to crash the printer when clicking fast enough in the purge buttons.
 
-• #2 Thermal runaway protection: Activated the machine protect system in case of termistor failure, printer do not burn itself.
+**#2** [Enhancement] Thermal runaway protection: Enabled the machine protection system in case of termistor failure, so the printer does not burn itself. [#50](../../issues/50) / [aaa55e4](https://github.com/BCN3D/BCN3DSigma-Firmware/commit/aaa55e413260d862f54a17a3982f6e3b10551439)
 
-• #3 Adjust filament purge bug: Similar problem like #1 when we did spam on purge button
+**#3** [Bug] Adjust filament purge: Similar problem like #1 when we did spam on purge button
 
-• #4 Bug Stop Print: System crashed sometimes when we stop the printer.
+**#4** [Bug] Stop Print: System crashed sometimes when we stop the print.
 
-• #5 Bug Print Settings Button: System crashed often when we change the window and in the same time printer request the data settings values. In those cases, printer could be busy while we are pressing the button. Now, Printer waits until printer is not busy.
+**#5** [Bug] Print Settings Button: System crashed often when we change the window and in the same time printer request the data settings values. In those cases, printer could be busy while pressing the button. Now, Printer waits until printer is not busy.
 
-• #6 New processing window after stop print: That's a preventive window to make sure that we do not do another operation during the Stopping print.
+**#6** [Enhancement] New processing window after stop print: That's a preventive window to make sure that we don't do other operations during the process of stopping the print.
 
-• #7 Timing Insert/Remove filament reduction considerable: Now, printer starts to heat up just when we press INSERT/REMOVE button. Before printer starts to heat up after doing all platform movements.
+**#7** [Enhancement] Reduction of Insert/Remove filament times: Now, the printer starts to heat up just when we press INSERT/REMOVE button. That way, the hotend is at temperature when the printer finishes all the required movements.
 
-• #8 Keep printer heated after doing filament conditioning: Now, printer keeps heated after doing Purge, Insert and Remove Filament as well. Before only keeps heated after doing preheat.
+**#8** [Enhancement] Keep the printer heated after doing any filament conditioning: Now, the printer keeps heating the hotends after doing some Purge, Insert or Remove Filament. If you want to cool down the printer, go to cooldown option under temperature menu.
 
-• #9 Deleted the Insert first window confirmation: Deleted to make quicker that process
+**#9** [Enhancement] Deleted the Insert first window confirmation: Deleted to make the process faster.
 
-• #10 Some problems on Pause/Resume Print: Added a new progress window during the pause extruders movements to make sure that we do not execute another Gcode Command. After Resume, it is not necessary.
+**#10** [Bug] Problems on Pause/Resume Print: Added the processing window during pause routine to make sure that we don't execute another Gcode. After Resume, it is not necessary.
 
-• #11 Bug Adjust filament purge and accept: When we pressed at the same time purge and accept,  the machine crashed because we execute 2 Gcodes at the same time. Now, when we press purge we can not do accept while extruder is purging and when we press accept show us a progress window.
+**#11** [Bug] Adjust filament purge and accept: When we pressed at the same time purge and accept,  the machine crashed because we execute 2 Gcodes at the same time. Now, when we press purge we can not do accept while extruder is purging and when we press accept show us a progress window.
 
-• #12 Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker XYZ movements.
+**#12** Some speeds movements adjusted: Some speeds movements have been adjusted to make less noisy and quicker XYZ movements.
 
-• #13 Some movements have been deleted or changed: Unnecessay or incoherent movements have been fixed. In upcomimg updates, more will be fixed.
+**#13** Some movements have been deleted or changed: Unnecessay or incoherent movements have been fixed. In upcomimg updates, more will be fixed.
 
-• #14 EEPROM version updated: Now V13 and before V12. This update means that we EEPROM values will be reset once after first start.
+**#14** EEPROM version updated: Now V13 and before V12. This update means that we EEPROM values will be reset once after first start.
 
-• #15 New Mcodes: M510 and M520: M510-Change temps left hotend config and M520-Change temps right hotend config. Format: e.g. M510 i210 r170 b70 p210.
+**#15** New Mcodes: M510 and M520: M510-Change temps left hotend config and M520-Change temps right hotend config. Format: e.g. M510 i210 r170 b70 p210.
 
-• #16 M505 command changes: Now when we reset the statistics, we save the date.
+**#16** M505 command changes: Now when we reset the statistics, we save the date.
 
