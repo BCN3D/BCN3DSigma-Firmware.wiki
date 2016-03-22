@@ -40,7 +40,7 @@ git pull
 You have the repository cloned and updated. Take notice of the branch name. You can find the version name under the section **branches**. Find the `.hex` file under the `Compiled Firmware` folder and upload it via Cura-BCN3D.
 
 ##Branches
-Each development branch will have a dedicated page where all the bugs will be listed and documented. 
+Each development branch will have a dedicated page where all the bugs will be listed and documented. Be aware of the RC versions to test.
 
 The actual development branches are: 
 
