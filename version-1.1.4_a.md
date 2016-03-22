@@ -44,4 +44,4 @@ Format example: _**M510 i210 r170 b70 p210.**_
 
 **#17** [Enhancement] LED Lights at start-up: Now the LED Lights fade in when starting the printer. They are synced up with the splash screen. 
 
-**#18** [Enhancement] `st_init()` advanced in setup to minimize steppers noise on start-up.
+**#18** [Enhancement] `st_init()` advanced in setup to minimize steppers noise on start-up. [dc10d3b](https://github.com/BCN3D/BCN3DSigma-Firmware/commit/dc10d3b5312a2b0f2e2180c81ed703dd9f416290)
