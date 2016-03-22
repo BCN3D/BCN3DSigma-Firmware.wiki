@@ -13,7 +13,7 @@ The `master` branch is the stable  and it's currently version `1.1.4`. From the 
 
 With a list of improvements we make a branch from the version ended with `_X` where X is a letter.
 
-So for example, the development branches `1.1.4_a` and `1.1.4_b` include a series of improvements not fully tested based on the `1.1.4` version. Hope all of this make sense. 
+So for example, the development branch `1.1.4_a` include a series of improvements not fully tested based on the `1.1.4` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
 
 This is a classic code development process and we want more, so we really want you to participate from the very beginning :+1: .
 
