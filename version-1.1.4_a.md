@@ -42,3 +42,6 @@ Format example: _**M510 i210 r170 b70 p210.**_
 
 **#16** [Bug] M505 command changes: Now it's mandatory to save the current date to properly reset the statistics.
 
+**#17** [Enhancement] LED Lights at start-up: Now the LED Lights fade in when starting the printer. They are synced up with the splash screen. 
+
+**#18** [Enhancement] `st_init()` advanced in setup to minimize steppers noise on start-up.
