@@ -1,4 +1,4 @@
-Changes of the version `1.1.4_a`:
+Changes of the version `1.1.4_f`:
 
 **#1** [Bug] during purge : users were able to crash the printer when clicking fast enough in the purge buttons.
 
