@@ -51,7 +51,7 @@ Format example: _**M510 i210 r170 b70 p210.**_
 **Z**: Z offset
 **z**: z-prove offset
 
-* M510: Change calibrations offsets
+* M530: Change calibrations offsets
 
 Format example: _**M530 X303.9 Y0.25 Z0.30 z-2.35.**_
 
