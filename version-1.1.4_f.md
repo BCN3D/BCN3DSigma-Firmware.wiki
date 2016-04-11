@@ -43,3 +43,15 @@ Format example: _**M510 i210 r170 b70 p210.**_
 **#16** [Enhancement] LED Lights at start-up: Now the LED Lights fade in when starting the printer. They are synced up with the splash screen. 
 
 **#17** [Enhancement] `st_init()` advanced in setup to minimize steppers noise on start-up. [dc10d3b](https://github.com/BCN3D/BCN3DSigma-Firmware/commit/dc10d3b5312a2b0f2e2180c81ed703dd9f416290)
+
+**#18** [Enhancement] New G-Code: M530. Command is case sensitive!
+
+**X**: X offset
+**Y**: Y offset
+**Z**: Z offset
+**z**: z-prove offset
+
+* M510: Change calibrations offsets
+
+Format example: _**M530 X303.9 Y0.25 Z0.30 z-2.35.**_
+
