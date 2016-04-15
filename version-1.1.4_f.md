@@ -49,7 +49,7 @@ Format example: _**M510 i210 r170 b70 p210.**_
 **X**: X offset
 **Y**: Y offset
 **Z**: Z offset
-**z**: z-prove offset
+**P**: z-prove offset
 
 * M530: Change calibrations offsets
 
