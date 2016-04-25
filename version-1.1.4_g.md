@@ -28,15 +28,15 @@ Changes of the version `1.1.5RC`:
 
 **#14** [Enhancement] New G-Codes: M510 and M520. Command is case sensitive!
 
-**i**: insert filament temperature
-**r**: remove filament temperature
-**b**: bed temperature
-**p**: printing temperature
+**I**: insert filament temperature
+**R**: remove filament temperature
+**B**: bed temperature
+**P**: printing temperature
 
 * M510: Change temperatures of the left hotend 
 * M520: Change temperatures of the right hotend 
 
-Format example: _**M510 i210 r170 b70 p210.**_
+Format example: _**M510 I210 R170 B70 P210.**_
 
 **#15** [Bug] M505 command changes: Now it's mandatory to save the current date to properly reset the statistics.
 
