@@ -53,5 +53,5 @@ Format example: _**M510 I210 R170 B70 P210.**_
 
 * M530: Change calibrations offsets
 
-Format example: _**M530 X303.9 Y0.25 Z0.30 z-2.35.**_
+Format example: _**M530 X303.9 Y0.25 Z0.30 P-2.35.**_
 
