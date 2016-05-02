@@ -2,7 +2,7 @@ Changes of the version `1.1.5RC`:
 
 **#1** [Bug] during purge : users were able to crash the printer when clicking fast enough in the purge buttons.
 
-**#2** [Enhancement] Thermal runaway protection: Enabled the machine protection system in case of termistor failure, so the printer does not burn itself. [#50](../../issues/50) / [aaa55e4](https://github.com/BCN3D/BCN3DSigma-Firmware/commit/aaa55e413260d862f54a17a3982f6e3b10551439)
+**#2** [Enhancement] Thermal Runaway Protection: Enabled the machine protection system in case of termistor failure, so the printer does not burn itself. In case of TRP activation, the printer will shut down all hotends and motors so it will stop printing and screen will blink. More details: TRP is always running when we set a target temperature so if hotends does not reach this temperature with an hyteresis and time period, printer will stop as we explained before. After TRP activation, printer must be rebooted. [#50](../../issues/50) / [aaa55e4](https://github.com/BCN3D/BCN3DSigma-Firmware/commit/aaa55e413260d862f54a17a3982f6e3b10551439)
 
 **#3** [Bug] Adjust filament purge: Similar problem like #1 when we did spam on purge button
 
@@ -44,7 +44,9 @@ Format example: _**M510 I210 R170 B70 P210.**_
 
 **#17** [Enhancement] `st_init()` advanced in setup to minimize steppers noise on start-up. [dc10d3b](https://github.com/BCN3D/BCN3DSigma-Firmware/commit/dc10d3b5312a2b0f2e2180c81ed703dd9f416290)
 
-**#18** [Enhancement] New G-Code: M530. Command is case sensitive!
+**#18** [Enhancement] Now reading SD Cards is more robust when we insert/remove SD Cards.
+
+**#19** [Enhancement] New G-Code: M530. Command is case sensitive!
 
 **X**: X offset
 **Y**: Y offset
