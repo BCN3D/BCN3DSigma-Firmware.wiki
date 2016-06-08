@@ -13,7 +13,7 @@ The `master` branch is the stable  and it's currently version `1.1.5`. From the 
 
 With a list of improvements we make a branch from the version ended with `_X` where X is a letter.
 
-So for example, the development branch `1.1.6RC` include a series of improvements not fully tested based on the `1.1.5` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
+So for example, the development branch `1.1.5_a` include a series of improvements not fully tested based on the `1.1.5` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
 
 This is a classic code development process and we want more, so we really want you to participate from the very beginning :+1: .
 
@@ -24,7 +24,7 @@ If you want to be the first to test the new firmware features, please follow the
 
 ####Old way - Repository not cloned
 1. Go to the main repository page and select the branch tagged as RC (Release Candidate).
-2. Download the `.zip`. Unzip it and fire up Cura-BCN3D. 
+2. Download the `.zip`. Unzip it and fire up [Cura-BCN3D](https://github.com/BCN3D/BCN3D-Cura-Windows). 
 3. Select the option in the menu: `Machine > Install Custom Firmware`
 4. Go to the repository folder you've just downloaded and select the `.hex` file under the `Compiled Firmware` folder. 
 5. The firmware will be uploaded. You can find more detailed info in this [wiki page](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Manually-changing-the-firmware-in-Cura).
