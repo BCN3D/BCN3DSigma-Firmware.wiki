@@ -1,4 +1,4 @@
-**#1** M-Codes: _**M510**_ and_** M520**_ are useful to change the temperature configuration for each hotend
+**#1** M-Codes: _**M510**_ and _**M520**_ are useful to change the temperature configuration for each hotend
 
 **I**: insert filament temperature
 **R**: remove filament temperature
