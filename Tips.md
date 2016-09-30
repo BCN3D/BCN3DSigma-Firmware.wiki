@@ -1,4 +1,4 @@
-**#1** M-Codes: M510 and M520 are useful to change the temperature configuration for each hotend
+**#1** M-Codes: _**M510**_ and_** M520**_ are useful to change the temperature configuration for each hotend
 
 **I**: insert filament temperature
 **R**: remove filament temperature
@@ -9,7 +9,7 @@
 
 Format example: _**M510 I210 R170 B70 P210.**_
 
-**#2** M-Code: M530 is useful to change the calibration values
+**#2** M-Code: _**M530**_ is useful to change the calibration values
 
 * **X**: X offset       <-----XR
 
