@@ -26,7 +26,7 @@ Also if we want to change a single value:
 
 Format example: _**M530 P-2.35.**_
 
-**#3** M-Code: M503 show us the configuration values
+**#3** M-Code: _**M503**_ show us the configuration values
 
 Example:
 
