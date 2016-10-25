@@ -1,13 +1,16 @@
 This kind of error can appear if something wrong happens:
 
-**If the thermistor don't detect temperature, the main board would not control well the heating:**
+**[1] If the thermistor don't detect temperature, the main board would not control well the heating:**
 
 **Messages:**
+
 Error(81): Left thermistor not  detected"
+
 Error(82): Right thermistor not detected"
+
 Error(83): Bed thermistor not detected"
 
-**Thermal Runaway Protection**
+**[2]Thermal Runaway Protection**
 
 This is a feature to protect your printer from burn up in flames if it has
 a thermistor coming off place (this happened to a friend of mine recently and
@@ -30,4 +33,5 @@ thermistor temperature is over the target, so you will have no problem if
 your extruder heater takes 2 minutes to hit the target on heating.
 
 **Message:**
+
 Error(88): Thermal runaway protection \n System stopped Heater_ID:
