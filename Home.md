@@ -49,6 +49,8 @@ The actual development branches are:
  
 And the older versions are:
 
+*  Release [1.2.1](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.1) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.1)
+
 *  Release [1.2.0](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.0) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.0)
 
 *  Release [1.1.6](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.1.6) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.1.6)
