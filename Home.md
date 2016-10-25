@@ -9,11 +9,11 @@ Here you'll find anything related to the firmware development for the BCN3D Sigm
 
 ## Development Process 
 
-The `master` branch is the stable  and it's currently version `1.1.5`. From the master is where the official releases are made. Once a release is done, the users, get to upgrade the version and give feedback to us. From all the feedback comming from a **lot** of places, we decide what bugs and what enhancements to tackle. 
+The `master` branch is the stable  and it's currently version `1.2.1`. From the master is where the official releases are made. Once a release is done, the users, get to upgrade the version and give feedback to us. From all the feedback comming from a **lot** of places, we decide what bugs and what enhancements to tackle. 
 
 With a list of improvements we make a branch from the version ended with `_X` where X is a letter.
 
-So for example, the development branch `1.1.5_a` include a series of improvements not fully tested based on the `1.1.5` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
+So for example, the development branch `1.2.1_a` include a series of improvements not fully tested based on the `1.2.1` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
 
 This is a classic code development process and we want more, so we really want you to participate from the very beginning :+1: .
 
@@ -34,7 +34,7 @@ If you want to be the first to test the new firmware features, please follow the
 ```git
 git clone https://github.com/BCN3D/BCN3DSigma-Firmware
 cd ./BCN3DSigma-Firmware
-git checkout v01-X.X.X_RC
+git checkout v01-X.X.XRC
 git pull 
 ``` 
 You have the repository cloned and updated. Take notice of the branch name. You can find the version name under the section **branches**. Find the `.hex` file under the `Compiled Firmware` folder and upload it via Cura-BCN3D.
