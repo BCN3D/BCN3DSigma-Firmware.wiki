@@ -44,7 +44,7 @@ Each development branch will have a dedicated page where all the bugs will be li
 
 The actual development branches are: 
 
-*  Release Candidate [1.2.1RC](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.1RC) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.1RC)
+*  Release Candidate [1.2.2RC](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.2RC) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.2RC)
 
  
 And the older versions are:
