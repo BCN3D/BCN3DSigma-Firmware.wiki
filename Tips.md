@@ -84,6 +84,7 @@ Once you finish the Bed Calibration, you have to print the Bed Calibration Mesh 
 
 Once the bed is flat by manual adjusting, you could apply a offset to get a success on Bed Calibration. Via usb communication you are able to see the bed log as the following:
 
+
 echo:enqueing "T0"
 
 echo:enqueing "G34"
@@ -141,7 +142,11 @@ Move to: 1 442.50
 
  Platform is Calibrated! ok
 
-The offset correction that you must apply are the values bold
+
+
+The offset correction that you must apply are the bold values. Using the following MCode you are able to set the offsets:
+
+ 
 
 
                                                      
