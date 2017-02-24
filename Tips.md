@@ -1,4 +1,4 @@
-# **#1** M-Codes: _**M510**_ and _**M520**_ are useful to change the temperature configuration for each hotend
+### **#1** M-Codes: _**M510**_ and _**M520**_ are useful to change the temperature configuration for each hotend
 
 **I**: insert filament temperature
 **R**: remove filament temperature
@@ -9,7 +9,7 @@
 
 Format example: _**M510 I210 R170 B70 P210.**_
 
-# **#2** M-Code: _**M530**_ is useful to change the calibration values
+### **#2** M-Code: _**M530**_ is useful to change the calibration values
 
 * **X**: X offset       <-----XR
 
@@ -26,7 +26,7 @@ Also if we want to change a single value:
 
 Format example: _**M530 P-2.35.**_
 
-# **#3** M-Code: _**M503**_ show us the configuration values
+### **#3** M-Code: _**M503**_ show us the configuration values
 
 Example:
 
@@ -75,7 +75,7 @@ Example:
 `echo: prints 4.00 hours print 15.00 prints finished 4.00 max temp L 216.00 max temp R 198.00 max temp B 50.00`
 
 
-# **#4** Bed Calibration Offsets procedure
+### **#4** Bed Calibration Offsets procedure
 
 Two offsets calibration have been implemented to set a correction to the screw left and right.
 
