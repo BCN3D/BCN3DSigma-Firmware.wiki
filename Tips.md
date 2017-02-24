@@ -144,9 +144,13 @@ Move to: 1 442.50
 
 
 
-The offset correction that you must apply are the bold values. Using the following MCode you are able to set the offsets:
+The offset correction that you must apply are the **bold values**. Using the following MCode you are able to set the offsets:
 
- 
+* M531 L dZ2 R dZ3    <--- Being the dZ2 the left offset value and dZ3 the right
+
+Example : M531 L 0.19 R 0.23
+
+
 
 
                                                      
