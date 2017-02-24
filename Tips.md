@@ -155,7 +155,7 @@ The offset correction that you must apply are the **bold values**. Using the fol
 
 * **M531 L dZ2 R dZ3**    <--- Being the dZ2 the left offset value and dZ3 the right
 
-* Example : **M531 L 0.19 R 0.23**
+* Example : **M531 L 0.26 R 0.22**
 
 After that, you will have stored the offsets.
 
