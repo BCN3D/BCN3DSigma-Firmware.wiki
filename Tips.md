@@ -75,6 +75,84 @@ echo:LOG:
 echo: prints 4.00 hours print 15.00 prints finished 4.00 max temp L 216.00 max temp R 198.00 max temp B 50.00
 
 
+**#4** Bed Calibration Offsets procedure
+
+Two offsets calibration have been implemented to set a correction to the screw left and right.
+
+**Procedure:**
+
+Once you finish the Bed Calibration, you have to print the Bed Calibration Mesh pattern. If your print results in a successful flat bed, you don't need to apply an offset. If not, you must adjust manually the screws until you get a successful flat bed. 
+
+Once the bed is flat by manual adjusting, you could apply a offset to get a success on Bed Calibration. Via usb communication you are able to see the bed log as the following:
+
+
+echo:enqueing "T0"
+
+echo:enqueing "G34"
+
+echo:Active Extruder: 0
+
+ok
+
+303.60
+
+Zvalue after home:0.00
+
+Bed x: 55.00 y: 265.00 z: -3.08
+
+Bed x: 55.00 y: 15.00 z: -3.03
+
+Bed x: 254.00 y: 15.00 z: -3.09
+
+Bed x: 55.00 y: 15.00 z: -3.02
+
+Bed x: 254.00 y: 15.00 z: -3.06
+
+Bed x: 254.00 y: 265.00 z: -3.05
+
+Probe 1: -3.08
+
+Probe 2: -3.05
+
+Probe 3: -3.11
+
+**Valor dZ2:  0.19**
+
+**Valor dZ3:  0.23**
+
+Voltes2:  0.03
+
+Aprox2:  0
+
+Vuitens2:  0
+
+
+Voltes3:  -0.04
+
+Aprox3:  0
+
+Vuitens3:  0
+
+Extruder active: 1
+
+Move to: 0 -458.40
+
+Move to: 0 458.40
+
+Move to: 1 442.50
+
+ Platform is Calibrated! ok
+
+
+
+The offset correction that you must apply are the **bold values**. Using the following MCode you are able to set the offsets:
+
+* **M531 L dZ2 R dZ3**    <--- Being the dZ2 the left offset value and dZ3 the right
+
+* Example : **M531 L 0.19 R 0.23**
+
+After that, you will have stored the offsets.
+
 
 
 
