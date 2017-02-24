@@ -98,40 +98,40 @@ Once the bed is flat by manual adjusting, you could apply a offset to get a succ
 
 `Zvalue after home:0.00`
 
-`Bed x: 55.00 y: 265.00 z: -3.08`
+`Bed x: 55.00 y: 265.00 z: -3.19`
 
-`Bed x: 55.00 y: 15.00 z: -3.03`
+`Bed x: 55.00 y: 15.00 z: -2.91`
 
-`Bed x: 254.00 y: 15.00 z: -3.09`
+`Bed x: 254.00 y: 15.00 z: -2.95`
 
-`Bed x: 55.00 y: 15.00 z: -3.02`
+`Bed x: 55.00 y: 15.00 z: -2.91`
 
-`Bed x: 254.00 y: 15.00 z: -3.06`
+`Bed x: 254.00 y: 15.00 z: -2.92`
 
-`Bed x: 254.00 y: 265.00 z: -3.05`
+`Bed x: 254.00 y: 265.00 z: -3.17`
 
-`Probe 1: -3.08`
+`Probe 1: -3.18`
 
-`Probe 2: -3.05`
+`Probe 2: -3.18`
 
-`Probe 3: -3.11`
+`Probe 3: -2.96`
 
-**`Valor dZ2:  0.19`**
+**`Valor dZ2:  0.26`**
 
-**`Valor dZ3:  0.23`**
+**`Valor dZ3:  0.22`**
 
-`Voltes2:  0.03`
+`Voltes2:  0.31`
 
-`Aprox2:  0`
+`Aprox2:  2`
 
-`Vuitens2:  0`
+`Vuitens2:  2`
 
 
-`Voltes3:  -0.04`
+`Voltes3:  0.26`
 
-`Aprox3:  0`
+`Aprox3:  2`
 
-`Vuitens3:  0`
+`Vuitens3:  2`
 
 `Extruder active: 1`
 
@@ -140,6 +140,12 @@ Once the bed is flat by manual adjusting, you could apply a offset to get a succ
 `Move to: 0 458.40`
 
 `Move to: 1 442.50`
+
+` dz2: 0.26 dz3: 0.22`
+
+ `Voltes cargol 2: 2/8 horari`
+
+  `Voltes cargol 3: 2/8 horari`
 
  `Platform is Calibrated! ok`
 
