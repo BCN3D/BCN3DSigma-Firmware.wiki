@@ -116,7 +116,7 @@ Once the bed is flat by manual adjusting, you could apply a offset to get a succ
 
 `Probe 3: -3.11`
 
-`**Valor dZ2:  0.19**`
+**`Valor dZ2:  0.19`**
 
 `**Valor dZ3:  0.23**`
 
