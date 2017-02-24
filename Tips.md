@@ -73,3 +73,6 @@ echo: R_INSERT 220.00 R_REMOVE 170.00 R_BED 65.00 R_PRINT 215.00
 echo:LOG:
 
 echo: prints 4.00 hours print 15.00 prints finished 4.00 max temp L 216.00 max temp R 198.00 max temp B 50.00
+
+**#4** Bed Calibration Offsets procedure
+
