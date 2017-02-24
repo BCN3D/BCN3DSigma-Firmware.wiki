@@ -85,37 +85,63 @@ Once you finish the Bed Calibration, you have to print the Bed Calibration Mesh 
 Once the bed is flat by manual adjusting, you could apply a offset to get a success on Bed Calibration. Via usb communication you are able to see the bed log as the following:
 
 echo:enqueing "T0"
+
 echo:enqueing "G34"
+
 echo:Active Extruder: 0
+
 ok
+
 303.60
+
 Zvalue after home:0.00
+
 Bed x: 55.00 y: 265.00 z: -3.08
+
 Bed x: 55.00 y: 15.00 z: -3.03
+
 Bed x: 254.00 y: 15.00 z: -3.09
+
 Bed x: 55.00 y: 15.00 z: -3.02
+
 Bed x: 254.00 y: 15.00 z: -3.06
+
 Bed x: 254.00 y: 265.00 z: -3.05
+
 Probe 1: -3.08
+
 Probe 2: -3.05
+
 Probe 3: -3.11
-**Valor dZ2:  0.19 **
-**Valor dZ3:  0.23 **
+
+**Valor dZ2:  0.19**
+
+**Valor dZ3:  0.23**
+
 Voltes2:  0.03
+
 Aprox2:  0
+
 Vuitens2:  0
 
+
 Voltes3:  -0.04
+
 Aprox3:  0
+
 Vuitens3:  0
 
 Extruder active: 1
+
 Move to: 0 -458.40
+
 Move to: 0 458.40
+
 Move to: 1 442.50
+
  Platform is Calibrated! ok
 
-The offset correction that you must apply are the values bolded
+The offset correction that you must apply are the values bold
 
 
                                                      
