@@ -76,3 +76,9 @@ echo: prints 4.00 hours print 15.00 prints finished 4.00 max temp L 216.00 max t
 
 **#4** Bed Calibration Offsets procedure
 
+Two offsets calibration have been implemented to set a correction to the screw left and right.
+
+Procedure:
+
+Once you finish the Bed Calibration, you have to print the Bed Calibration Mesh pattern. If your print results in a successful flat bed, you don't need to apply an offset. If not, you must adjust manually the screws until you get a successful flat bed.                                                            
+
