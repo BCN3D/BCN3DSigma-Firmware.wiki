@@ -118,7 +118,7 @@ Once the bed is flat by manual adjusting, you could apply a offset to get a succ
 
 **`Valor dZ2:  0.19`**
 
-`**Valor dZ3:  0.23**`
+**`Valor dZ3:  0.23`**
 
 `Voltes2:  0.03`
 
