@@ -150,6 +150,8 @@ The offset correction that you must apply are the **bold values**. Using the fol
 
 * Example : **M531 L 0.19 R 0.23**
 
+After that, you will have stored the offsets.
+
 
 
 
