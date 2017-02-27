@@ -77,7 +77,7 @@ Example:
 
 ### **#4** Bed Calibration Offsets procedure
 
-Two offsets calibration have been implemented to set a correction to the screw left and right.
+Two offsets calibration have been implemented to set a correction on left and right screw.
 
 **Procedure:**
 
