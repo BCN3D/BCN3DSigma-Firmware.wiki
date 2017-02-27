@@ -75,9 +75,9 @@ Example:
 `echo: prints 4.00 hours print 15.00 prints finished 4.00 max temp L 216.00 max temp R 198.00 max temp B 50.00`
 
 
-### **#4** Bed Calibration Offsets procedure
+### **#4** Bed Calibration Offsets procedure 
 
-Two offsets calibration have been implemented to set a correction on left and right screw.
+[Release v01-1.2.2]Two offsets calibration have been implemented to set a correction on left and right screw.
 
 **Procedure:**
 
