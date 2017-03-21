@@ -15,9 +15,9 @@ Format example: _**M510 I210 R170 B70 P210.**_
 
 * **Y**: Y offset       <-----YR
 
-* **Z**: Z offset       <-----ZR
+* **Z**: Z offset       <-----ZL
 
-* **P**: z-prove offset <-----ZL
+* **P**: z-prove offset <-----ZR
 
 
 Format example: _**M530 X303.9 Y0.25 Z0.30 P-2.35.**_
