@@ -9,11 +9,11 @@ Here you'll find anything related to the firmware development for the BCN3D Sigm
 
 ## Development Process 
 
-The `master` branch is the stable  and it's currently version `1.2.2`. From the master is where the official releases are made. Once a release is done, the users, get to upgrade the version and give feedback to us. From all the feedback comming from a **lot** of places, we decide what bugs and what enhancements to tackle. 
+The `master` branch is the stable  and it's currently version `1.2.3`. From the master is where the official releases are made. Once a release is done, the users, get to upgrade the version and give feedback to us. From all the feedback comming from a **lot** of places, we decide what bugs and what enhancements to tackle. 
 
 With a list of improvements we make a branch from the version ended with `_X` where X is a letter.
 
-So for example, the development branch `1.2.3_dev` include a series of improvements not fully tested based on the `1.2.2` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
+So for example, the development branch `1.2.4_dev` include a series of improvements not fully tested based on the `1.2.3` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
 
 This is a classic code development process and we want more, so we really want you to participate from the very beginning :+1: .
 
@@ -44,11 +44,11 @@ Each development branch will have a dedicated page where all the bugs will be li
 
 The actual development branches are: 
 
-*  Release Candidate [1.2.3RC](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.3RC) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.3)
-
-
+*  Developer branch [1.2.4_dev](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.4_dev_dupli)
  
 And the older versions are:
+
+*  Release [1.2.3](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.3) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.3)
 
 *  Release [1.2.2](https://github.com/BCN3D/BCN3DSigma-Firmware/tree/v01-1.2.2) and [details of changes](https://github.com/BCN3D/BCN3DSigma-Firmware/wiki/1.2.2)
 
