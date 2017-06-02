@@ -82,7 +82,7 @@ Headers e.g. (code commented, important in bold):
 
 `T1                                ;switch to the 2nd extruder`
 
-**`;here starts the purge procedure as dual extrusion makes`**
+**`;here the purge procedure starts as dual extrusion makes`**
 
 `G92 E0                            ;zero the extruded length`
 
@@ -98,7 +98,7 @@ Headers e.g. (code commented, important in bold):
 
 `G92 E0`
 
-**`;here ends the purge procedure as dual extrusion makes`**
+**`;here the purge procedure ends as dual extrusion makes`**
 
 `G91`
 
