@@ -136,7 +136,7 @@ Headers e.g. (code commented, important in bold):
 
 `T0`
 
-`G28 X0  		**;Duplication mode need to start after home**`
+`G28 X0  		;Duplication mode need to start after home`
 
 `G92 E-4 ;zero the extruded length again`
 
