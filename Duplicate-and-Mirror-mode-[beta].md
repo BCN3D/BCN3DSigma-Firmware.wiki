@@ -25,7 +25,7 @@ At first, if the offset is higher than 0.05 mm, the further nozzle is going to s
 
 ### **How do you setup duplicate or mirror mode?**
 
-Nowadays we don’t have ready our Cura software for dual printing but it’s possible to set up the gcode to it work.
+Nowadays we don’t have ready our Cura software for dual printing but it’s possible to set up the gcode to make it works.
 
 _First step:_
 
@@ -126,12 +126,12 @@ Headers e.g. (code commented, important in bold):
 
 **`;Note: the X axis should be homed after changing dual x-carriage mode.`**
 
-**`M605 S2 X105	;Set duplication mode	`**
+`M605 S2 X105	;Set duplication mode	`
 
 `G92 E-4 ;zero the extruded length again`
 
 ;Gcode starts below
 
-[Last update 15/06/2017]
+[Last update 23/06/2017]
 
 Next week, new changes
