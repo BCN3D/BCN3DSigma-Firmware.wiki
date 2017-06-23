@@ -9,11 +9,10 @@ As user there are some concepts that can be taken into account when we are going
 
 For a given Z offset what can happen is that the first layer wouldn’t be well adhered with the bed. This offset can be negative or positive, meaning that the right nozzle is higher or lower than left nozzle, so what we developed this feature with the following approach:
 
-* Set the bed height with the closer nozzle with the print surface for collision avoiding with the glass(This may change)
-
 * We consider that a good Z offset is less than 0.05 mm because is height difference between lines in Z calibration
 
 * For a high Z offset(higher than 0.05) we recommend to use raft to compensate this offset
+
 
 According to use raft, we developed a custom raft according to the offset of the printer. 
 
@@ -21,6 +20,10 @@ According to use raft, we developed a custom raft according to the offset of the
 ### **How is custom raft going to work?**
 
 At first, if the offset is higher than 0.05 mm, the further nozzle is going to start the raft. This hotend is going to repeat the first raft layer until be in the same height as the other hotend.
+
+### **What does it happen if I have an offset higher than 0.05mm?**
+
+The printer is going to work as a raft gcode, taking the first layer as reference to make the compensation. 
 
 
 ### **How do you setup duplicate or mirror mode?**
