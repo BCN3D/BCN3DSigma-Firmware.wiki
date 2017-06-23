@@ -42,37 +42,33 @@ Use at the beginning of the gcode the proper G/M codes to start with the dual mo
 
 ### **How do you activate duplicate or mirror mode?**
 
-There are 4 modes:
+There are 2 modes:
 
 * Duplication mode
 
 * Duplication Mirror mode
 
-* Duplication Raft mode
-
-* Duplication Raft Mirror mode
-
 Actually we don’t release configs for that but the gcode headers have to follow this structure:
 
 Headers e.g. (code commented, important in bold):
 
-**`M605 S2 ;here you are activating the dual mode`**
+`M190 S58`
+
+`M104 S210 T0`
 
 `M190 S58`
 
-**`M104 S210 T0	;here you are setting the temperatures as a single extruder print but before you set the same temperature for both hotends`**
+`M104 S210 T1`
 
 `M190 S65`
 
 `M109 S210 T0`
 
-**`M605 S3	; here you disable the dupli mode`**
+`M109 S210 T1`
 
 `G21                               ;metric values`
 
 `G90                               ;absolute positioning`
-
-`M82                               ;set extruder to absolute mode`
 
 `M107                              ;start with the fan off`
 
@@ -80,9 +76,7 @@ Headers e.g. (code commented, important in bold):
 
 `G28 Z0                            ;move Z to min endstops`
 
-`T1                                ;switch to the 2nd extruder`
-
-**`;here the purge procedure starts as dual extrusion makes`**
+`T0                                ;switch to the 2nd extruder`
 
 `G92 E0                            ;zero the extruded length`
 
@@ -90,15 +84,17 @@ Headers e.g. (code commented, important in bold):
 
 `G92 E0                            ;zero the extruded length again`
 
-`T0                                ;switch to the 1st extruder`
+`G1 F2400 E-4`
+
+`T1                                ;switch to the 1st extruder`
 
 `G92 E0                            ;zero the extruded length`
 
 `G1 F141.08 E10.0 ;extrude 10.0mm of feed stock`
 
-`G92 E0`
+`G92 E0                            ;zero the extruded length again`
 
-**`;here the purge procedure ends as dual extrusion makes`**
+`G1 F2400 E-4`
 
 `G91`
 
@@ -106,9 +102,15 @@ Headers e.g. (code commented, important in bold):
 
 `G90`
 
+`T0`
+
 **`;Select in which mode you will work`**
 
-**`;M605 S2 [Xnnn] [Rmmm]: Duplication mode. The second extruder will duplicate the first with nnn`**
+**`;Note: the X axis should be homed after changing dual x-carriage mode.`**
+
+**`;M605 S3: Default mode`**
+
+**`;M605 S5 [Xnnn] [Rmmm]: Duplication mode. The second extruder will duplicate the first with nnn`**
 
 **`;                         millimeters x-offset and an optional differential hotend temperature of`**
 
@@ -118,14 +120,6 @@ Headers e.g. (code commented, important in bold):
 
 **`;`**
 
-**`;Note: the X axis should be homed after changing dual x-carriage mode.`**
-
-**`;M605 S3: Default mode`**
-
-**`;M605 S4: Duplication Mirror mode`**
-
-**`;M605 S5 [Xnnn] [Rmmm]: Duplication Raft mode`**
-
 **`;M605 S6: Duplication Raft Mirror mode`**
 
 **`;`**
@@ -133,10 +127,6 @@ Headers e.g. (code commented, important in bold):
 **`;Note: the X axis should be homed after changing dual x-carriage mode.`**
 
 **`M605 S2 X105	;Set duplication mode	`**
-
-`T0`
-
-**`G28 X0  		;Duplication mode need to start after home`**
 
 `G92 E-4 ;zero the extruded length again`
 
