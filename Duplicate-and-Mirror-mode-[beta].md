@@ -136,5 +136,3 @@ Headers e.g. (code commented, important in bold):
 ;Gcode starts below
 
 [Last update 23/06/2017]
-
-Next week, new changes
