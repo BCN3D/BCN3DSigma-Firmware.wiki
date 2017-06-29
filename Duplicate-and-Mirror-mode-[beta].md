@@ -135,6 +135,6 @@ Headers e.g. (code commented, important in bold):
 
 ;Gcode starts below
 
-[Hollow_Draudi_dupli](https://drive.google.com/open?id=0B2_NQ_EdNa7Hdkk2NmtCaGR3QVU)
+[Hollow_Draudi_dupli](https://drive.google.com/file/d/0B2_NQ_EdNa7Hdkk2NmtCaGR3QVU/view?usp=sharing)
 
 [Last update 23/06/2017]
