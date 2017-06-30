@@ -117,7 +117,7 @@ Headers e.g. (code commented, important in bold):
 
 **`;                         millimeters x-offset and an optional differential hotend temperature of`**
 
-**`;                         mmm degrees. E.g., with "M605 S2 X100 R2" the second extruder will duplicate`**
+**`;                         mmm degrees. E.g., with "M605 S5 X100 R2" the second extruder will duplicate`**
 
 **`;                         the first with a spacing of 100mm in the x direction and 2 degrees hotter.`**
 
@@ -129,7 +129,7 @@ Headers e.g. (code commented, important in bold):
 
 **`;Note: the X axis should be homed after changing dual x-carriage mode.`**
 
-`M605 S2 X105	;Set duplication mode	`
+`M605 S5 X105	;Set duplication mode	`
 
 `G92 E-4 ;zero the extruded length again`
 
