@@ -5,7 +5,7 @@ By using duplicate/mirror mode you are able to print se same gcode at the same t
 As user there are some concepts that can be taken into account when we are going to use duplicate/mirror mode. The most important is to know what is the Z offset of the printer because when you are printing with duplicate mode the height bed is the same for each nozzle.
 
  
-### **What can happen if the Z offset is high?**
+### **What can it happen if the Z offset is high?**
 
 For a given Z offset what can happen is that the first layer wouldn’t be well adhered with the bed. This offset can be negative or positive, meaning that the right nozzle is higher or lower than left nozzle, so what we developed this feature with the following approach:
 
