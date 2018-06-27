@@ -35,3 +35,12 @@ your extruder heater takes 2 minutes to hit the target on heating.
 **Message:**
 
 Error(88): Thermal runaway protection \n System stopped Heater_ID:
+
+### #3 Heating sanity check
+
+This waits for a watch period in milliseconds when the target temperature is increased. If the temperature has not increased at the end of that period, the target temperature is set to zero.
+
+**Messages:**
+
+ERROR(89): Hotend Heater_ID is not heating
+ERROR(89): BED is not heating
