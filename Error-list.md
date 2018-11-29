@@ -1,6 +1,6 @@
 This kind of errors can appear if something wrong happens:
 
-### #1 If the thermistor doesn't detect temperature, the main board would not control well the heating:
+### #1 If the thermistor doesn't detect temperature, the main board would not control properly the heating:
 
 **Messages:**
 
@@ -12,11 +12,9 @@ Error(83): Bed thermistor not detected"
 
 ### #2 Thermal Runaway Protection
 
-This is feature protects your printer from burn up in flames if it has
-a thermistor coming off place (this happened to a friend of mine recently and
-motivated me writing this feature).
+This is feature protects your printer against a thermistor malfunction that could cause damage on the printer.
 
-The issue: If a thermistor come off, it will read a lower temperature than actual.
+The issue itself: If a thermistor come off, it will read a lower temperature than actual.
 The system will turn the heater on forever, burning up the filament and anything
 else around.
 
