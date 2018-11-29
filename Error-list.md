@@ -1,6 +1,6 @@
 This kind of errors can appear if something wrong happens:
 
-### #1 If the thermistor don't detect temperature, the main board would not control well the heating:
+### #1 If the thermistor doesn't detect temperature, the main board would not control well the heating:
 
 **Messages:**
 
